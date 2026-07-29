@@ -9,8 +9,7 @@ import {
 } from '@nestjs/common';
 import { CreateOrderDto } from './dto/create-order.dto';
 import { ORDER_SERVICE } from '../config';
-import { ClientProxy, RpcException } from '@nestjs/microservices';
-import { catchError } from 'rxjs';
+import { ClientProxy } from '@nestjs/microservices';
 import { PaginationDto } from '../common';
 
 @Controller('orders')
